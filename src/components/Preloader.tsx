@@ -8,7 +8,7 @@ interface PreloaderProps {
 }
 
 function waitForFonts(): Promise<void> {
-  return document.fonts.ready.then(() => {});
+  return document.fonts.ready.then(() => { });
 }
 
 export default function Preloader({ onComplete }: PreloaderProps) {
@@ -160,7 +160,7 @@ export default function Preloader({ onComplete }: PreloaderProps) {
         }}
       />
 
-      <p className="preloader-label">l337.me / initializing signal</p>
+      <p className="preloader-label">bdt.ninja / initializing signal</p>
     </div>
   );
 }

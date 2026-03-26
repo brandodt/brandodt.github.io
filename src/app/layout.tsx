@@ -40,8 +40,8 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Mharbhi Brando Dela Torre — Cybersecurity & Web Developer",
     description: "Cybersecurity analyst and web developer. Building secure applications.",
-    url: "https://l337.me",
-    siteName: "l337.me",
+    url: "https://bdt.ninja",
+    siteName: "bdt.ninja",
     locale: "en_US",
     type: "website",
   },
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
     title: "Mharbhi Brando Dela Torre — Cybersecurity & Web Developer",
     description: "Cybersecurity and web development.",
   },
-  metadataBase: new URL("https://l337.me"),
+  metadataBase: new URL("https://bdt.ninja"),
 };
 
 export default function RootLayout({

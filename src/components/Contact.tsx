@@ -7,7 +7,7 @@ const LINKS = [
   { label: "GitHub", href: "https://github.com/brandodt" },
   { label: "LinkedIn", href: "https://linkedin.com/in/brandodt" },
   { label: "Instagram", href: "https://instagram.com/bruhnd0" },
-  { label: "Domain", href: "https://l337.me" },
+  { label: "Domain", href: "https://bdt.ninja" },
 ];
 
 export default function Contact() {
@@ -194,7 +194,7 @@ export default function Contact() {
       {/* Footer */}
       <div ref={footerRef} className="contact-footer">
         <p className="contact-footer-copy">
-          © {new Date().getFullYear()} MHARBHI BRANDO DELA TORRE — L337.ME
+          © {new Date().getFullYear()} MHARBHI BRANDO DELA TORRE — BDT.NINJA
         </p>
         <p className="contact-footer-copy">
           BUILT SECURE · SHIPPED WITH INTENT

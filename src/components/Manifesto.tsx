@@ -141,7 +141,7 @@ export default function Manifesto({ onWaveformUpdate }: ManifestoProps) {
             className="text-mono"
             style={{ fontSize: "0.625rem", color: "#F0EBE0", opacity: 0.3, letterSpacing: "0.15em" }}
           >
-            l337.me / 2026
+            bdt.ninja / 2026
           </p>
         </div>
       </div>

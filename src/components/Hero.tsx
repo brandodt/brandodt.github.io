@@ -215,7 +215,7 @@ export default function Hero({ waveformAmplitude }: HeroProps) {
         <span className="section-label">Vol. 1 / 2026</span>
       </div>
 
-      {/* Top-left: L337.ME header */}
+      {/* Top-left: bdt.ninja header */}
       <div
         style={{
           position: "absolute",
@@ -223,7 +223,7 @@ export default function Hero({ waveformAmplitude }: HeroProps) {
           left: "clamp(1.5rem, 4vw, 5rem)",
         }}
       >
-        <span className="section-label">BRANDO</span>
+        <span className="section-label">bdt.ninja</span>
       </div>
 
       {/* Bottom-right: role + scroll hint */}
