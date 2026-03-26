@@ -7,33 +7,33 @@ import { gsap, ScrollTrigger } from "@/lib/gsap";
 const NOW_ITEMS = [
   {
     label: "LISTENING",
-    value: "Kind of Blue — Miles Davis",
-    note: "on repeat since 1959",
+    value: "Ghost Town — Kanye West",
+    note: "still hits hard",
   },
   {
     label: "READING",
-    value: "Giovanni's Room — Baldwin",
-    note: "third time through",
+    value: "Atomic Habits — James Clear",
+    note: "practical, no-nonsense self-improvement advice",
   },
   {
     label: "BUILDING",
-    value: "Ara",
-    note: "coming soon(ish)",
+    value: "This portfolio!",
+    note: "a new playground for my frontend experiments and learnings",
   },
   {
     label: "WEARING",
-    value: "Vintage Levi's 501 / 1988",
-    note: "the real ones",
+    value: "y2k techwear",
+    note: "because why not have fun with fashion in a way that also feels functional and comfortable?",
   },
   {
     label: "CITY",
-    value: "Barcelona, ES",
+    value: "Tondo, Manila",
     note: "for now",
   },
   {
     label: "WORKING",
-    value: "Evinova - Mobile Software Engineer",
-    note: "healthcare tech, hybrid",
+    value: "IT Intern @ Philstaff Management Services, Inc.",
+    note: "gaining hands-on experience in IT support and operations, while also exploring my interest in frontend development through personal projects and learning resources",
   }
 ];
 

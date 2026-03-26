@@ -55,7 +55,7 @@ export const PROJECTS: Project[] = [
     ],
     stack: ["React Native", "Expo", "TypeScript", "NativeWind", "React Navigation"],
     bg: "linear-gradient(160deg, #0A1408 0%, #12201E 40%, #060606 100%)",
-    bgImage: "/memento.png",
+    bgImage: "/gofit.png",
     accentColor: "#00D084",
     textAccent: "#00D084",
     externalUrl: "https://github.com/brandodt/gofit-app",
